@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "EMG Hand Gesture Recognition (NinaPro DB1/DB5)"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: "EMG"
+    family-names: "HGR Authors"
+date-released: 2026-03-14
+license: MIT

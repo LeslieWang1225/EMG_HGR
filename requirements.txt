@@ -1,0 +1,12 @@
+# Core ML stack
+tensorflow
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+tqdm
+
+# KAN layers
+# If you do not use KAN models, you can remove this.
+tfkan

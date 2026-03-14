@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Data (do not commit)
+data/raw/
+data/processed/
+
+# Outputs (do not commit)
+outputs/models/
+outputs/logs/
+outputs/figures/
+
+# OS
+.DS_Store
+Thumbs.db
